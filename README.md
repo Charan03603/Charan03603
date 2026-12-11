@@ -140,19 +140,21 @@ An AI-based research project focused on detecting social engineering attacks in 
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Charan03603&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="95%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Charan03603&show_icons=true&theme=tokyonight&hide_border=true" width="95%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Charan03603&layout=compact&theme=tokyonight&hide_border=true" width="70%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Charan03603&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="70%" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Charan03603&theme=tokyonight&hide_border=true" width="95%" />
 </p>
+
 
 ---
 
